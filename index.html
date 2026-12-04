@@ -68,23 +68,22 @@ p { margin: 0; }
 .celebrating .tree-sparks { opacity:1; }
 .tree-sparks i { position:absolute; width:10px; aspect-ratio:1; border-radius:50%; transform:translate(-50%,-50%); background:#fff8ca; box-shadow:0 0 12px 5px #ffd658a0; animation:twinkle 1.35s var(--spark-delay) ease-in-out infinite alternate; }
 @keyframes twinkle { from { opacity:.14; transform:translate(-50%,-50%) scale(.48); } to { opacity:.85; transform:translate(-50%,-50%) scale(.95); } }
-.finale-chefs { position:fixed; z-index:0; bottom:7dvh; inset-inline:0; height:min(40dvh, 370px); overflow:hidden; pointer-events:none; }
-.finale-chefs img { position:absolute; bottom:0; width:auto; height:min(100%, 38dvh); max-width:24vw; object-fit:contain; object-position:bottom; transform:translateY(104%); }
-.finale-chefs img:first-child { right:calc(50% + min(22vw, 245px)); }
-.finale-chefs img:last-child { left:calc(50% + min(22vw, 245px)); }
+.finale-chefs { position:fixed; z-index:0; bottom:0; inset-inline:0; height:100dvh; overflow:hidden; pointer-events:none; }
+.finale-chefs img { position:absolute; bottom:0; width:auto; height:min(72dvh, 760px); max-width:34vw; object-fit:contain; object-position:bottom; transform:translateY(104%); }
+.finale-chefs img:first-child { right:calc(50% + min(15vw, 190px)); }
+.finale-chefs img:last-child { left:calc(50% + min(15vw, 190px)); }
 .celebrating .finale-chefs img { animation:chef-pop .8s .25s cubic-bezier(.2,.8,.35,1) both; }
 .celebrating .finale-chefs img:last-child { animation-delay:.42s; }
-@keyframes chef-pop { 0% { transform:translateY(104%); } 77% { transform:translateY(-4%); } 100% { transform:translateY(0); } }
+@keyframes chef-pop { 0% { transform:translateY(104%); } 79% { transform:translateY(2%); } 100% { transform:translateY(5%); } }
 .showcase > :is(h2,p,button) { position:relative; z-index:2; }
 @media(max-width:601px) {
-  .finale-chefs { bottom:17dvh; }
-  .finale-chefs img { max-width:29vw; }
+  .finale-chefs img { width:45vw; height:auto; max-width:none; max-height:60dvh; }
   .finale-chefs img:first-child { right:auto; left:1vw; }
   .finale-chefs img:last-child { left:auto; right:1vw; }
   .tree-sparks i { width:6px; }
 }
 @media(prefers-reduced-motion:reduce) {
-  .celebrating .finale-chefs img { animation:none; transform:none; }
+  .celebrating .finale-chefs img { animation:none; transform:translateY(5%); }
   .tree-sparks i { animation:none; opacity:.55; }
 }
 .showcase h2, .showcase p { padding: 6px 14px; border-radius: 18px; background: #fff3dfec; box-shadow: 0 3px 10px #6f3a2a20; }
