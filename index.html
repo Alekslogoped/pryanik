@@ -62,7 +62,8 @@ p { margin: 0; }
 .finish:hover:enabled { background: #aa455c; }
 .finish:disabled { box-shadow: none; }
 .showcase { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: end; gap: 8px; padding: 0 0 clamp(42px, 20dvh, 195px); color: #64343c; text-align: center; }
-.tree-frame { position:relative; z-index:1; width:min(100%, 580px, 58dvh); }
+.tree-frame { position:relative; z-index:1; width:min(100%, 700px, 69dvh, calc(100dvh - clamp(42px, 20dvh, 195px) - 118px)); translate:clamp(-34px, -2vw, -7px) 0; }
+@media(max-width:601px) { .tree-frame { width:min(100%, 69dvh); translate:-1vw 0; } }
 .showcase canvas { display:block; width:100%; height:auto; aspect-ratio:1; }
 .tree-sparks { position:absolute; inset:0; pointer-events:none; opacity:0; }
 .celebrating .tree-sparks { opacity:1; }
